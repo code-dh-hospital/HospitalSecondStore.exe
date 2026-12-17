@@ -6,6 +6,13 @@
 
 #
 
+## [v.3.26.1217.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612170-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612170-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612170-NasDHSolutions.json)</sup></sup></sub>
+- ✨: Đồng bộ phát hành `HospitalSecondStore.exe` liên kết với `HosMed.Core.v.3.26.1217.0` (`Forms/SecondStore/FrmXuatToaBS.cs`), `OTH.Adapter.v.1.26.1217.0`, `OTH.XForms.v.1.26.1217.0`.
+- 🐛: Đảm bảo khi xuất hoặc hủy xuất đơn thuốc ngoại trú tại quầy kho lẻ/tủ trực, dữ liệu `xml130` ngoại trú tự động đồng bộ lại nhất quán (và short-circuit 0 DELETE cho BN Thu phí thuần).
+- ☑: https://i.dh-his.com/hdhiswork/TOLAPTRINH/issues/203
+- 📗: Không thay đổi DDL mới trong EXE này. Mô tả: [Mo-ta-tolaptrinh-203-doisoat-xml130-khong-ho-so-vang-tang-toc.md](https://github.com/dhhiswork/Mo-ta-he-thong/blob/main/BHXH/Mo-ta-tolaptrinh-203-doisoat-xml130-khong-ho-so-vang-tang-toc.md)
+- 📕: Kho Lẻ (`HospitalSecondStore.exe`) -> Xuất toa bác sĩ (`FrmXuatToaBS`).
+
 ## [v.3.26.1211.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612110-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612110-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612110-NasDHSolutions.json)</sup></sup></sub>
 - ✨: Cập nhật liên thông Dược Quốc Gia v1.1 (vượt chặn F5 WAF bằng Adaptive Split `50 -> 25 -> 5 -> 1`, nút `[Đã có tồn đầu (Bỏ qua)]`, UX Tab 3 & xem JSON Request on-demand Tab 4).
 - 🐛: Khắc phục lỗi tải DM Thuốc QG trang 13/1091 (`<`), nuốt `message` tồn đầu, chặn `kiemkho` rác `tontt = 0`, tinh gọn JSON TOAST và tối ưu truy vấn PostgreSQL.
