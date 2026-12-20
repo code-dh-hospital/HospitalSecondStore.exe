@@ -6,6 +6,16 @@
 
 #
 
+## [v.3.26.1220.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612200-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612200-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612200-NasDHSolutions.json)</sup></sup></sub>
+- ✨: Cập nhật HosMed.Core.dll lên v3.26.1220.0 (LOI#1144).
+- 🐛: Sửa cột nhaphdtt trong BCT NXT dùng giá trị thực tế theo HĐ.
+- ☑: https://i.dh-his.com/hdhiswork/LOI/issues/1144
+- 📗: https://xgtqkapnwmjscfabjeod.supabase.co/storage/v1/object/public/votranh415/issues/issue-1144/202612200757-659_composed_horizontal_1797753377357.png
+- 📗: https://xgtqkapnwmjscfabjeod.supabase.co/storage/v1/object/public/votranh415/issues/issue-1144/202612200757-661_composed_horizontal_1797753425687.png
+- 📗: https://toaphtkusnojnfctgvnz.supabase.co/storage/v1/object/public/ohau27.08/issues/issue-1144/202612200854-676_capture_c_vuong_after_1797756854509.png
+- 📗: https://xgtqkapnwmjscfabjeod.supabase.co/storage/v1/object/public/votranh415/issues/issue-1144/202612200857-679_capture_c_binh_after_1797757021470.png
+- 📕: Áp dụng mọi kho (khoaduoc=1/2) khi tinhtiennxt='1'; không đổi tham số.
+
 ## [v.3.26.1217.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612170-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612170-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612170-NasDHSolutions.json)</sup></sup></sub>
 - ✨: Đồng bộ phát hành `HospitalSecondStore.exe` liên kết với `HosMed.Core.v.3.26.1217.0` (`Forms/SecondStore/FrmXuatToaBS.cs`), `OTH.Adapter.v.1.26.1217.0`, `OTH.XForms.v.1.26.1217.0`.
 - 🐛: Đảm bảo khi xuất hoặc hủy xuất đơn thuốc ngoại trú tại quầy kho lẻ/tủ trực, dữ liệu `xml130` ngoại trú tự động đồng bộ lại nhất quán (và short-circuit 0 DELETE cho BN Thu phí thuần).
