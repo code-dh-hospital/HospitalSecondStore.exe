@@ -6,6 +6,14 @@
 
 #
 
+## [v.3.26.1222.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612220-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612220-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612220-NasDHSolutions.json)</sup></sup></sub>
+- ✨: YEUCAU#1142: HospitalSecondStore.exe: chọn / đổi kho lẻ cấp phát theo phân quyền tài khoản (1 kho vào thẳng, ≥ 2 kho chọn khi đăng nhập + F9).
+- 🐛: Đóng gói lại với DLL đã phát hành của YEUCAU#1142 (không đổi mã nguồn EXE): OTH.Adapter 1.26.1222.1, OTH.XForms 1.26.1222.0, OTH.XForms.v.1.0 1.26.1222.5, LibraryApp 4.26.1222.0, HosMed.Core 3.26.1222.0, HosPrinter 3.26.1222.3.
+- ☑: https://i.dh-his.com/hdhiswork/YEUCAU/issues/1142
+- 📗: Zero-DDL — 1 dòng `current.coderun.option_phanquyen_kho_duoc_nt` (mặc định tắt => hành vi cũ 100%).
+- 📕: Chi tiết: [Mo-ta-yeucau-1142-chon-kho-cap-phat-theo-tai-khoan.md](https://github.com/dhhiswork/Mo-ta-he-thong/blob/main/KHOADUOC-NHATHUOC/Mo-ta-yeucau-1142-chon-kho-cap-phat-theo-tai-khoan.md) (Local: [Mo-ta-he-thong](../../Mo-ta-he-thong/KHOADUOC-NHATHUOC/Mo-ta-yeucau-1142-chon-kho-cap-phat-theo-tai-khoan.md))
+  - ![SecondStore 1 kho / Tắt](https://nnotmymmhysawugaoegv.supabase.co/storage/v1/object/public/image-debug/issues/issue-1142/debug-image-secondstore-printer-tat-1kho.png)
+
 ## [v.3.26.1220.0]() <sub><sup><sup>[⬇️OneDrive](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612200-OneDrive.json) [⬇️GoogleStorage](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612200-GoogleStorage.json) [⬇️NasDHSolutions](https://code-dh-hospital.github.io/directTo/?&redirect_url=https%3A%2F%2Fo-dh-007-default-rtdb.asia-southeast1.firebasedatabase.app%2FdirectTo%2FHospitalSecondStoreexe%2F32612200-NasDHSolutions.json)</sup></sup></sub>
 - ✨: Cập nhật HosMed.Core.dll lên v3.26.1220.0 (LOI#1144).
 - 🐛: Sửa cột nhaphdtt trong BCT NXT dùng giá trị thực tế theo HĐ.
